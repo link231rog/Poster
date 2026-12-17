@@ -16,7 +16,7 @@ Engineering gave me a systematic way of thinking: control systems, signal analys
 
 Research Assistant at **[DIGAI Lab](https://yangmenglinsite.github.io/)**, **HKUST(GZ)**, working with **[Prof. Menglin Yang](https://yangmenglinsite.github.io/)** since August 2026. Research focus: **Agent Memory** and **multi-agent systems**.
 
-- **ARR Oct 2026** under review (1st author) — Multi-Agent, Memory & RL · HKUST(GZ), Tencent Yuanbao, SWU
+- **ARR Oct 2026** under review (1st author) — Multi-Agent, Memory & RL · HKUST(GZ), SWU
 - **Decision Model Harness** — research project in progress
 - Member of **EZE LAB**, Southwest University, advised by **[Prof. Junjie Huang](https://huangjunjie-cs.github.io/)**
 
